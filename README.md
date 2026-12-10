@@ -15,6 +15,8 @@ I set the requirements and the architecture, decide the testing strategy and wha
 | [Architecture](docs/architecture.md) | An async pipeline on Cloudflare Workers, Queues and R2 for slow, paid model calls |
 | [Decisions](docs/decisions/README.md) | Why it is shaped that way, and what each choice costs |
 | [How I develop software](docs/sdlc.md) | The lifecycle end to end: spec, tests, gates, staging, deploy, operations, incidents |
+| [Agent guardrails](agent-guardrails/README.md) | Rules, permissions and a tested hook for working with an AI coding agent |
+| [Worked example](docs/examples/deploy-order.md) | One change from incident to merged fix |
 | [Evaluation harness](evals/README.md) | Checks on AI-written rubrics, including a bias check |
 | [FocusGroup.AI](https://github.com/bakarih/focusgroup-ai) | A separate, fully open multi-agent project |
 
