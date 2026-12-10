@@ -1,0 +1,44 @@
+{
+  "signals": [
+    {
+      "name": "Coaching",
+      "description": "A rockstar coach with a bachelor's degree",
+      "suggestedQuestions": [
+        "Tell me about someone you coached through a hard conversation."
+      ],
+      "expectations": [
+        "Handles it reliably"
+      ]
+    },
+    {
+      "name": "Queue ownership",
+      "description": "Keeps response times on target",
+      "suggestedQuestions": [
+        "Do you have children?"
+      ],
+      "expectations": [
+        "Handles it reliably"
+      ]
+    },
+    {
+      "name": "Customer judgment",
+      "description": "De-escalates and decides fairly",
+      "suggestedQuestions": [
+        "Describe an escalation you resolved."
+      ],
+      "expectations": [
+        "Handles it reliably"
+      ]
+    },
+    {
+      "name": "Product feedback",
+      "description": "Turns recurring tickets into clear reports",
+      "suggestedQuestions": [
+        "What pattern did you spot, and what happened next?"
+      ],
+      "expectations": [
+        "Handles it reliably"
+      ]
+    }
+  ]
+}

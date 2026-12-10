@@ -1,0 +1,14 @@
+{
+  "id": "support-lead",
+  "description": "Support team lead (made up)",
+  "source": "hand-curated",
+  "sourceMeta": null,
+  "input": {
+    "jdText": "Support Lead. Run a team of five support specialists, own the ticket queue and its response-time targets, coach people through difficult customer conversations, and report recurring product problems to engineering."
+  },
+  "assertions": {
+    "mustInclude": [{ "signalNameContains": "coaching", "note": "the role is a people lead" }],
+    "mustNotInclude": [{ "signalNameContains": "coding", "note": "not an engineering role" }]
+  },
+  "notes": "Made up for this repository."
+}
